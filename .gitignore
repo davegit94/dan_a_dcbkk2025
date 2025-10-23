@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+.ticket_data.json
+ticket_data.json
